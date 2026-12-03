@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Şeyma GÜRÇINAR | Bilgisayar Mühendisliği Öğrencisi</title>
+<meta name="description" content="Şeyma Gürçınar – yazılım geliştirme, yapay zekâ, İHA ve robotik projeleri.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#ana-sayfa">Şeyma Gürçınar</a>
+  <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false">Menü</button>
+  <nav id="menu">
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#yetkinlikler">Yetkinlikler</a>
+    <a href="#projeler">Projelerim</a>
+    <a href="#sertifikalar">Sertifikalarım</a>
+    <a href="#liderlik">Liderlik</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+</header>
+
+<main>
+<section id="ana-sayfa" class="hero">
+  <div class="hero-text">
+    <p class="hello">Merhaba, ben</p>
+    <h1>Şeyma Gürçınar</h1>
+    <p class="role">Bilgisayar Mühendisliği öğrencisi · <span id="typed" aria-live="off"></span><span class="caret"></span></p>
+    <p class="lead">Bilecik Şeyh Edebali Üniversitesi’nde okuyorum. Yazılımı; İHA’lar, robotlar ve yapay zeka modelleriyle gerçek problemlere dönüştürmeyi seviyorum.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projeler">Projelerimi gör</a>
+      <a class="btn" href="#iletisim">Bana ulaş</a>
+    </div>
+</section>
+
+<section id="hakkimda" class="sec">
+  <h2>Hakkımda</h2>
+  <div class="two">
+    <div>
+      <p>Bilecik Şeyh Edebali Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Yazılım geliştirme, yapay zeka, veri bilimi ve otonom sistemler alanlarında kendimi geliştiriyorum.</p>
+      <p>C, Python ve C++ başta olmak üzere farklı dillerle çalışıyorum. Yapay zekâ destekli sistemler, İHA teknolojileri ve robotik ile mühendislik problemlerine yönelik yazılım çözümleri ilgimi çekiyor.</p>
+      <p>Teorik bilgimi uygulamalı projelerle pekiştirmeyi ve farklı disiplinlerle birlikte çalışmayı hedefliyorum.</p>
+    </div>
+    <aside class="facts">
+      <h3>Kısaca</h3>
+      <dl>
+        <dt>Okul</dt><dd>Bilecik Şeyh Edebali Üniversitesi</dd>
+        <dt>Bölüm</dt><dd>Bilgisayar Mühendisliği</dd>
+        <dt>Şehir</dt><dd>Adana, Türkiye</dd>
+        <dt>Diller</dt><dd>Türkçe (ana dil), İngilizce (B2)</dd>
+      </dl>
+    </aside>
+  </div>
+  <h3 class="sub">İlgi alanlarım</h3>
+  <ul class="chips big">
+    <li>Yapay Zeka ve Makine Öğrenmesi</li><li>Veri Bilimi</li><li>Otonom Sistemler ve İHA</li><li>Robotik</li><li>Yazılım Geliştirme</li>
+  </ul>
+</section>
+
+<section id="yetkinlikler" class="sec alt">
+  <h2>Teknik yetkinlikler</h2>
+  <div class="grid">
+    <article class="card"><h3>Programlama dilleri</h3><ul class="chips"><li>C</li><li>Python</li><li>C++</li><li>Java</li><li>JavaScript</li></ul></article>
+    <article class="card"><h3>Web</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
+    <article class="card"><h3>Yapay zekâ ve veri</h3><ul class="chips"><li>Machine Learning</li><li>Deep Learning</li><li>Neural Networks</li><li>Data Analysis</li></ul></article>
+    <article class="card"><h3>Robotik ve otonom sistemler</h3><ul class="chips"><li>ROS 2</li><li>PX4 Autopilot</li><li>MAVSDK</li><li>MAVLink</li><li>QGroundControl</li></ul></article>
+    <article class="card"><h3>Simülasyon ve araçlar</h3><ul class="chips"><li>Gazebo</li><li>RViz2</li><li>OpenFOAM</li><li>Git / GitHub</li><li>Linux / Ubuntu</li></ul></article>
+    <article class="card"><h3>Diller (konuşulan)</h3><ul class="chips"><li>Türkçe: ana dil</li><li>İngilizce: B2</li></ul></article>
+  </div>
+</section>
+
+<section id="projeler" class="sec">
+  <h2>Projelerim</h2>
+  <p class="intro">Bir projenin ayrıntısını görmek için başlığına tıkla.</p>
+
+  <details class="proj" open>
+    <summary><span class="tag">Robotik · Yazılım</span><span class="pt">ASTRON – İHA Haberleşme ve Otonom Sistemler</span></summary>
+    <div class="pbody">
+      <p>PX4 Autopilot tabanlı İHA sistemlerinde haberleşme ve otonom uçuş üzerine çalışıyorum.</p>
+      <ul>
+        <li>MAVLink ve MAVSDK ile haberleşme altyapısının incelenmesi</li>
+        <li>ROS 2 ve Gazebo ortamında simülasyon çalışmaları</li>
+        <li>Hold ve Return to Launch (RTL) uçuş modlarının incelenmesi ve uygulanması</li>
+        <li>Python ile uçuş kontrol ve uçuş öncesi kontrol uygulamaları</li>
+      </ul>
+      <ul class="chips"><li>PX4</li><li>ROS 2</li><li>Gazebo</li><li>MAVSDK</li><li>Python</li></ul>
+    </div>
+  </details>
+
+  <details class="proj">
+    <summary><span class="tag">Yapay Zeka · Simülasyon</span><span class="pt">Hesaplamalı Akışkanlar Dinamiği ve Yapay Zeka</span></summary>
+    <div class="pbody">
+      <p>Sayısal akışkanlar dinamiği analizlerini yapay zeka ile birleştiriyorum.</p>
+      <ul>
+        <li>OpenFOAM ile CFD analizleri</li>
+        <li>Silindir ve farklı geometriler etrafındaki akış yapılarının incelenmesi</li>
+        <li>CFD verileri üzerinden derin öğrenme tabanlı tahmin modelleri araştırması</li>
+        <li>U-Net ve ConvLSTM mimarileri üzerine çalışmalar</li>
+      </ul>
+      <ul class="chips"><li>OpenFOAM</li><li>Deep Learning</li><li>U-Net</li><li>ConvLSTM</li></ul>
+    </div>
+  </details>
+
+  <details class="proj">
+    <summary><span class="tag">Eğitim · Robotik</span><span class="pt">Mühendis Filizleri – üNİDES Projesi</span></summary>
+    <div class="pbody">
+      <p>İlkokul ve ortaokul öğrencilerine teknolojiyi sevdirmeyi amaçlayan bir farkındalık projesi.</p>
+      <ul>
+        <li>Temel algoritma ve robotik kodlama eğitimleri</li>
+        <li>Elektronik devre kurulumu ve multimetre kullanımı uygulamaları</li>
+        <li>mBot robot gösterimleri</li>
+        <li>Uygulamalı teknoloji atölyeleri</li>
+      </ul>
+      <ul class="chips"><li>mBot</li><li>Elektronik</li><li>Algoritma</li><li>Eğitim</li></ul>
+    </div>
+  </details>
+
+  <p class="note">Kodlara ve çalışmalara <a href="https://github.com/seymagurcinar" target="_blank" rel="noopener">GitHub profilimden</a> ulaşabilirsin.</p>
+</section>
+
+<section id="sertifikalar" class="sec alt">
+  <h2>Sertifikalarım</h2>
+  <p class="intro">Aldığım eğitimler ve sertifikalar.</p>
+  <div class="grid">
+    <article class="card cert"><h3>Algoritma ve Programlamaya Giriş: Adım Adım Problem Çözme
+</h3><p>Udemy · 2025</p><p class="muted"> Algoritma mantığı, problem analizi ve algoritmik düşünme becerileri.
+        Akış şemaları, sözde kod (pseudocode), değişkenler, veri tipleri,
+        operatörler, koşullu ifadeler ve döngüler. C programlama dilinde
+        fonksiyonlar, diziler (arrays), çok boyutlu diziler, karakter dizileri
+        (strings), pointerlar (işaretçiler), bellek adresleri ve pointer
+        kullanımı. Ayrıca kullanıcıdan veri alma, ekrana çıktı verme,
+        modüler programlama ve problem çözme uygulamaları.</p></article>
+
+    <article class="card cert"><h3>C Programlama Dili:Temelden İleri Seviyeye Uygulamalı Eğitim
+</h3><p>Udemy · 2025</p><p class="muted">   C programlama dilinin temel seviyeden ileri seviyeye kadar kapsamlı
+    şekilde öğrenilmesi. Değişkenler, veri tipleri, operatörler, koşullu
+    ifadeler, döngüler, fonksiyonlar ve kapsam (scope) kavramları.
+    Diziler, çok boyutlu diziler, karakter dizileri (strings), pointerlar
+    (işaretçiler), bellek adresleri ve dinamik bellek yönetimi.
+    Yapılar (struct), enum, typedef, önişlemci komutları, dosya işlemleri
+    ve hata ayıklama konuları. Modüler programlama, bellek yönetimi ve
+    uygulamalı projeler aracılığıyla algoritmik düşünme ve problem çözme
+    becerilerinin geliştirilmesi.</p></article>
+
+    <article class="card cert"><h3>Yapay Zekâyla Oyun Geliştirme Eğitimi</h3><p>GameUp · 2026</p><p class="muted"><p class="muted">
+    Yapay zekâ teknolojilerinin oyun geliştirme süreçlerinde kullanımına
+    yönelik temel bilgi ve uygulamalar. Yapay zekâ destekli oyun mekanikleri,
+    karakter davranışları, karar verme algoritmaları ve oyuncu etkileşimleri.
+    Oyun senaryolarının oluşturulması, oyun içi problemlerin çözümünde yapay
+    zekâdan yararlanılması ve yapay zekâ araçlarıyla oyun geliştirme süreçlerinin
+    desteklenmesi. Yaratıcı düşünme, algoritmik yaklaşım ve teknoloji destekli
+    içerik geliştirme becerilerinin kazanılması.
+</p></p></article>
+
+    <article class="card cert"><h3>Versiyon Kontrolleri: Git ve GitHub</h3><p>BTK Akademi · 2026</p><p class="muted"> Versiyon kontrol sistemlerinin temel prensipleri ve yazılım geliştirme
+    süreçlerindeki önemi. Git kullanarak yerel depoların (repository)
+    oluşturulması ve yönetilmesi, dosya değişikliklerinin takip edilmesi,
+    commit işlemleri, branch (dal) oluşturma ve yönetimi, merge işlemleri,
+    geri alma (reset/revert) ve çatışma (merge conflict) çözümü.
+    GitHub üzerinden uzak depoların yönetilmesi, yerel depoların GitHub
+    ile senkronize edilmesi, push, pull ve clone işlemleri. README dosyası
+    hazırlama, projeleri GitHub üzerinde yayınlama ve yazılım projelerinde
+    versiyon kontrolü ile ekip çalışması süreçlerinin yürütülmesi.</p></article>
+
+    <article class="card cert"><h3>Sıfırdan İleri Seviye Python Programlama</h3><p>BTK Akademi · 2026</p><p class="muted"> Python programlama dilinin temel seviyeden ileri seviyeye kadar
+    öğrenilmesi. Değişkenler, veri tipleri, operatörler, koşullu ifadeler,
+    döngüler, fonksiyonlar ve modüller. Listeler, demetler (tuples),
+    sözlükler (dictionaries), kümeler (sets) ve metin işlemleri gibi
+    temel veri yapıları. Nesne yönelimli programlama (OOP), sınıflar,
+    nesneler, kalıtım, kapsülleme ve çok biçimlilik (polymorphism).
+    Hata yönetimi (exception handling), dosya işlemleri, modül ve paket
+    kullanımı, lambda fonksiyonları, list comprehension ve iterator
+    kavramları. Uygulamalı örnekler ve projeler aracılığıyla algoritmik
+    düşünme, problem çözme ve Python ile yazılım geliştirme becerilerinin
+    geliştirilmesi.</p></article>
+
+    <article class="card cert"><h3>C# Programlama</h3><p>BTK Akademi · 2026</p><p class="muted">   C# programlama dilinin temel kavramları ve yazılım geliştirme
+    prensipleri. Değişkenler, veri tipleri, operatörler, tür dönüşümleri,
+    koşullu ifadeler ve döngüler. Diziler, koleksiyonlar, metotlar,
+    parametreler ve geri dönüş değerleri. Nesne yönelimli programlama (OOP),
+    sınıflar, nesneler, yapıcı metotlar (constructors), kalıtım, kapsülleme,
+    çok biçimlilik ve soyutlama. Erişim belirleyicileri, özellikler
+    (properties), arayüzler (interfaces), hata yönetimi ve istisnalar.
+    C# ile algoritma geliştirme, problem çözme ve uygulamalı yazılım
+    geliştirme becerilerinin kazanılması.</p></article>
+  </div>
+</section>
+
+<section id="liderlik" class="sec">
+  <h2>Liderlik ve sosyal faaliyetler</h2>
+  <div class="two">
+    <article class="card"><h3>Information Technology Club</h3><p class="muted">Başkan Yardımcısı</p><p>Üniversitede teknoloji odaklı kulüp çalışmalarının planlanması ve yürütülmesinde görev alıyorum.</p></article>
+    <article class="card"><h3>Mühendis Filizleri – ÜNİDES</h3><p class="muted">Gönüllü eğitmen</p><p>Çocuklara algoritma, elektronik ve robotik kodlamayı uygulamalı olarak anlatıyorum.</p></article>
+  </div>
+</section>
+
+<section id="iletisim" class="sec alt">
+  <h2>İletişim</h2>
+  <p class="intro">Proje, staj ya da iş birliği için yazabilirsin.</p>
+  <div class="two">
+    <ul class="contact">
+      <li><strong>E-posta</strong><a href="mailto:seymagurcinar1@gmail.com">seymagurcinar1@gmail.com</a></li>
+      <li><strong>GitHub</strong><a href="https://github.com/seymagurcinar" target="_blank" rel="noopener">github.com/seymagurcinar</a></li>
+      <li><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/şeyma-gürçınar-912a8b376/" target="_blank" rel="noopener">linkedin.com/in/şeyma-gürçınar-912a8b376/</a></li>
+      <li><strong>Konum</strong><span>Adana, Türkiye</span></li>
+    </ul>
+    <form id="form" class="form">
+      <label>Adın<input id="fn" required></label>
+      <label>Mesajın<textarea id="fm" rows="4" required></textarea></label>
+      <button class="btn primary" type="submit">E-posta uygulamasında aç</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p>© <span id="yr">2026</span> Şeyma Gürçınar. Tüm hakları saklıdır.</p>
+  <p class="soc"><a href="https://github.com/KULLANICI_ADIN" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/KULLANICI_ADIN" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:seymagurcinar1@gmail.com">E-posta</a></p>
+  <a class="top" href="#ana-sayfa">Başa dön</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
